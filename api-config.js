@@ -1,6 +1,6 @@
 // Leave empty when the Express server hosts this website on the same address.
 // Set a full origin only if the API is hosted separately, for example:
-// window.CONTACT_API_BASE = 'https://api.emamfood.co.uk';
+// window.CONTACT_API_BASE = 'https://api.emamfoodservices.co.uk';
 window.CONTACT_API_BASE = window.CONTACT_API_BASE || '';
 
 // API Configuration for Backend Integration

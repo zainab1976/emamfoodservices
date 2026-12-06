@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const gmailParams = new URLSearchParams({
                 view: 'cm',
                 fs: '1',
-                to: 'info@emamfood.co.uk',
+                to: 'info@emamfoodservices.com',
                 su: 'New Customer Enquiry - Emam Food Distribution',
                 body: gmailBody
             });

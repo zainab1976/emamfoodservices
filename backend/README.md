@@ -21,10 +21,10 @@ This is a simple Express.js backend for managing orders.
    Then set these values in `backend/.env`. Do not commit that file.
    ```
    RESEND_API_KEY=re_your_real_key
-   CONTACT_TO_EMAIL=zzaaini.16@gmail.com
+   CONTACT_TO_EMAIL=info@emamfoodservices.com
    CONTACT_FROM_EMAIL=Emam Food Distribution <onboarding@resend.dev>
    ```
-   `onboarding@resend.dev` is Resend's shared test sender. It can deliver only to the email address on your Resend account. After you verify `emamfood.co.uk`, change the sender to `Emam Food Distribution <noreply@emamfood.co.uk>` and change `CONTACT_TO_EMAIL` to `info@emamfood.co.uk`.
+   `onboarding@resend.dev` is Resend's shared test sender. It can deliver only to the email address on your Resend account. After you verify `emamfoodservices.com`, change the sender to `Emam Food Distribution <noreply@emamfoodservices.com>`. Enquiries are delivered to `info@emamfoodservices.com`.
 
 ## Running the Server
 
@@ -118,7 +118,7 @@ The contact form and the website must be served by this Node app so `/api/contac
 6. Point the domain at this Node.js application.
 7. Restart the app and submit the contact form on the live site.
 
-Until `emamfood.co.uk` is verified in Resend, keep `CONTACT_FROM_EMAIL` as `Emam Food Distribution <onboarding@resend.dev>`. Resend will only deliver those test messages to the inbox on your Resend account.
+Until `emamfoodservices.com` is verified in Resend, keep `CONTACT_FROM_EMAIL` as `Emam Food Distribution <onboarding@resend.dev>`. Resend will only deliver those test messages to the inbox on your Resend account. After verification, set `CONTACT_FROM_EMAIL` to `Emam Food Distribution <noreply@emamfoodservices.com>` so mail can arrive at `info@emamfoodservices.com`.
 
 ## Deployment Options
 
