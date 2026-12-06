@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node backend/server.js",
     "dev": "node backend/server.js",
-    "static": "npx serve ."
+    "static": "npx serve .",
+    "postinstall": "npm install --prefix backend"
   },
   "keywords": [
     "food",
