@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emam Food Distribution - Food Distribution</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="assets/css/lanza-theme.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <a href="#home" class="logo logo-animated" aria-label="Emam Food Distribution">
+                    <div class="logo-animation">
+                        <div class="logo-animation__track" aria-hidden="true">
+                            <div class="logo-animation__truck">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" class="logo-animation__truck-svg" role="presentation">
+                                    <path d="M95 220c0-95 77-172 172-172 55 0 104 26 136 67" fill="none" stroke="#F39A1B" stroke-width="42" stroke-linecap="round"/>
+                                    <path d="M403 115c24 30 38 68 38 109 0 95-77 172-172 172-77 0-142-50-165-119" fill="none" stroke="#22A85A" stroke-width="42" stroke-linecap="round"/>
+                                    <circle cx="418" cy="105" r="45" fill="#22A85A"/>
+                                    <path d="M418 78l10 20 22 3-16 15 4 22-20-11-20 11 4-22-16-15 22-3z" fill="#FFD447"/>
+                                    <rect x="125" y="195" rx="22" ry="22" width="220" height="110" fill="#F36F21"/>
+                                    <rect x="320" y="210" rx="20" ry="20" width="90" height="95" fill="#F36F21"/>
+                                    <path d="M346 226h44c8 0 14 6 14 14v30h-72v-44z" fill="#1E2A3A" opacity="0.9"/>
+                                    <rect x="155" y="175" rx="16" ry="16" width="220" height="70" fill="#F28B1C"/>
+                                    <path d="M170 195h190" stroke="#ffffff" stroke-width="8" opacity="0.35"/>
+                                    <path d="M170 215h190" stroke="#ffffff" stroke-width="8" opacity="0.35"/>
+                                    <path d="M185 170c-10-20 10-45 32-33 12-22 46-18 48 8 26-10 42 18 22 38-38 10-70 8-102-13z" fill="#22A85A"/>
+                                    <circle cx="280" cy="148" r="18" fill="#E74C3C"/>
+                                    <path d="M276 126c10-12 22-10 28-2-10 0-18 4-20 10z" fill="#22A85A"/>
+                                    <path d="M320 132c26 0 46 16 46 36s-20 36-46 36-46-16-46-36 20-36 46-36z" fill="#F5B041"/>
+                                    <path d="M360 140c24 0 42 14 42 32s-18 32-42 32-42-14-42-32 18-32 42-32z" fill="#F8C471"/>
+                                    <g class="logo-wheel">
+                                        <circle cx="185" cy="320" r="34" fill="#F36F21"/>
+                                        <circle cx="185" cy="320" r="22" fill="#ffffff"/>
+                                    </g>
+                                    <g class="logo-wheel">
+                                        <circle cx="370" cy="320" r="34" fill="#F36F21"/>
+                                        <circle cx="370" cy="320" r="22" fill="#ffffff"/>
+                                    </g>
+                                    <path class="logo-speed-line" d="M95 270h45" stroke="#F36F21" stroke-width="10" stroke-linecap="round" opacity="0.6"/>
+                                    <path class="logo-speed-line logo-speed-line--delay" d="M80 295h60" stroke="#F36F21" stroke-width="10" stroke-linecap="round" opacity="0.35"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="logo-animation__brand">
+                            <span class="logo-animation__brand-primary">Emam Food</span>
+                            <span class="logo-animation__brand-secondary">Distribution</span>
+                        </p>
+                    </div>
+                </a>
+                <div class="header-right">
+                    <div class="order-line">
+                        <i class="fas fa-phone"></i>
+                        <span>Order Line: <a href="tel:+923064025025">0306 4025025</a></span>
+                    </div>
+                    <div class="cart-icon-container">
+                        <button id="cartBtn" class="cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span id="cartCount" class="cart-count">0</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#gallery">Items Gallery</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-wrapper">
+                <!-- Hero Content (Left Side) -->
+        <div class="hero-content">
+            <div class="halal-logo-container">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 300 300"
+                    role="img"
+                    aria-label="Halal logo"
+                    class="halal-logo"
+                >
+                    <defs>
+                        <!-- Clip top / bottom halves -->
+                        <clipPath id="clipTop">
+                            <rect x="0" y="0" width="300" height="150" />
+                        </clipPath>
+                        <clipPath id="clipBottom">
+                            <rect x="0" y="150" width="300" height="150" />
+                        </clipPath>
+                    </defs>
+
+                    <!-- Outer green ring -->
+                    <circle cx="150" cy="150" r="140" fill="#4CAF50" />
+
+                    <!-- Inner white ring (to mimic the double ring look) -->
+                    <circle cx="150" cy="150" r="128" fill="#ffffff" />
+
+                    <!-- Inner main circle (used as base) -->
+                    <circle cx="150" cy="150" r="118" fill="#ffffff" />
+
+                    <!-- Top half green fill -->
+                    <circle cx="150" cy="150" r="118" fill="#4CAF50" clip-path="url(#clipTop)" />
+
+                    <!-- Divider line between halves -->
+                    <rect x="32" y="148" width="236" height="4" fill="#4CAF50" />
+
+                    <!-- Arabic text (top) -->
+                    <text
+                        x="150"
+                        y="112"
+                        text-anchor="middle"
+                        font-size="78"
+                        fill="#ffffff"
+                        font-family="Amiri, Scheherazade New, 'Noto Naskh Arabic', serif"
+                        style="font-weight:700"
+                        direction="rtl"
+                        unicode-bidi="bidi-override"
+                    >حلال</text>
+
+                    <!-- HALAL text (bottom) -->
+                    <text
+                        x="150"
+                        y="218"
+                        text-anchor="middle"
+                        font-size="54"
+                        fill="#4CAF50"
+                        font-family="Arial, Helvetica, sans-serif"
+                        style="font-weight:800; letter-spacing:2px"
+                    >HALAL</text>
+                </svg>
+            </div>
+                    <h1 class="hero-title">
+                        <span class="title-line">EMAM food</span>
+                        <span class="title-line highlight">distribution</span>
+                    </h1>
+                    <p class="hero-description">
+                        Your trusted partner for high-quality halal food products. 
+                        Serving restaurants, cafes, and food service establishments with excellence.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">200+</div>
+                            <div class="stat-label">Products</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100+</div>
+                            <div class="stat-label">Clients</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Support</div>
+                        </div>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="#gallery" class="btn-primary">
+                            <span>Explore Products</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn-secondary">
+                            <span>Get in Touch</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Hero Visual (Right Side) -->
+                <div class="hero-visual">
+                    <div class="hero-image-grid">
+                        <div class="hero-image-item item-1">
+                            <img src="images/slide bun.png" alt="Fresh Buns">
+                        </div>
+                        <div class="hero-image-item item-2">
+                            <img src="images/slide ppoultry.png" alt="Poultry">
+                        </div>
+                        <div class="hero-image-item item-3">
+                            <img src="images/slide pizza.png" alt="Pizza">
+                        </div>
+                        <div class="hero-image-item item-4">
+                            <img src="images/slide fries.png" alt="Fries">
+                        </div>
+                    </div>
+                    <div class="hero-decoration">
+                        <div class="decoration-circle circle-1"></div>
+                        <div class="decoration-circle circle-2"></div>
+                        <div class="decoration-circle circle-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="currentColor"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Items Gallery Section -->
+    <section id="gallery" class="gallery-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Products</span>
+                <h2 class="section-title">Items Gallery</h2>
+                <p class="section-subtitle">Explore our wide range of premium food products</p>
+            </div>
+            <div class="gallery-grid">
+                <!-- Poultry -->
+                <div class="category-card featured" data-category="poultry">
+                    <div class="card-image-wrapper">
+                        <div class="card-image">
+                        <img src="images/POULTRY.png" alt="Poultry">
+                        </div>
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-pattern"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-drumstick-bite"></i>
+                        </div>
+                        <h3 class="card-title">Poultry</h3>
+                        <p class="card-description">Fresh & premium quality</p>
+                        <div class="card-cta">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frozen -->
+                <div class="category-card" data-category="frozen">
+                    <div class="card-image-wrapper">
+                        <div class="card-image">
+                        <img src="images/Frozen.png" alt="Frozen">
+                        </div>
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-pattern"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <h3 class="card-title">Frozen</h3>
+                        <p class="card-description">Premium frozen products</p>
+                        <div class="card-cta">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fries -->
+                <div class="category-card" data-category="fries">
+                    <div class="card-image-wrapper">
+                        <div class="card-image">
+                        <img src="images/Fries.png" alt="Fries">
+                        </div>
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-pattern"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3 class="card-title">Fries</h3>
+                        <p class="card-description">Crispy & delicious</p>
+                        <div class="card-cta">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="category-card" data-category="drinks">
+                    <div class="card-image-wrapper">
+                        <div class="card-image">
+                        <img src="images/Drinks.png" alt="Drinks">
+                        </div>
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-pattern"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-glass-water"></i>
+                        </div>
+                        <h3 class="card-title">Drinks</h3>
+                        <p class="card-description">Refreshing beverages</p>
+                        <div class="card-cta">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flour & Marination -->
+                <div class="category-card" data-category="flour">
+                    <div class="card-image-wrapper">
+                        <div class="card-image">
+                        <img src="images/Flour & Marination.png" alt="Flour & Marination">
+                        </div>
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-pattern"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-mortar-pestle"></i>
+                        </div>
+                        <h3 class="card-title">Flour & Marination</h3>
+                        <p class="card-description">Essential ingredients</p>
+                        <div class="card-cta">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Buns -->
+                <div class="category-card" data-category="buns">
+                    <div class="card-image-wrapper">
+                        <div class="card-image">
+                        <img src="images/Buns.jpeg" alt="Buns">
+                        </div>
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-pattern"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-bread-slice"></i>
+                        </div>
+                        <h3 class="card-title">Buns</h3>
+                        <p class="card-description">Fresh baked goods</p>
+                        <div class="card-cta">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kitchen Hygiene -->
+                <div class="category-card" data-category="hygiene">
+                    <div class="card-image-wrapper">
+                        <div class="card-image">
+                        <img src="images/Kitchen hygiene.jpeg" alt="Kitchen Hygiene">
+                        </div>
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-pattern"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-spray-can"></i>
+                        </div>
+                        <h3 class="card-title">Kitchen Hygiene</h3>
+                        <p class="card-description">Clean & safe solutions</p>
+                        <div class="card-cta">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Oils & Fats -->
+                <div class="category-card" data-category="oils">
+                    <div class="card-image-wrapper">
+                        <div class="card-image">
+                        <img src="images/Oils & Fats.jpeg" alt="Oils & Fats">
+                        </div>
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-pattern"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-oil-can"></i>
+                        </div>
+                        <h3 class="card-title">Oils & Fats</h3>
+                        <p class="card-description">Premium cooking oils</p>
+                        <div class="card-cta">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sauces & Satches -->
+                <div class="category-card" data-category="sauces">
+                    <div class="card-image-wrapper">
+                        <div class="card-image">
+                        <img src="images/Sauces & Sachets.jpeg" alt="Sauces & Sachets">
+                        </div>
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-pattern"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-wine-bottle"></i>
+                        </div>
+                        <h3 class="card-title">Sauces & Sachets</h3>
+                        <p class="card-description">Flavorful condiments</p>
+                        <div class="card-cta">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizza -->
+                <div class="category-card" data-category="pizza">
+                    <div class="card-image-wrapper">
+                        <div class="card-image">
+                        <img src="images/Pizza.jpeg" alt="Pizza">
+                        </div>
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-pattern"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-pizza-slice"></i>
+                        </div>
+                        <h3 class="card-title">Pizza</h3>
+                        <p class="card-description">Complete pizza solutions</p>
+                        <div class="card-cta">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Packaging -->
+                <div class="category-card" data-category="packaging">
+                    <div class="card-image-wrapper">
+                        <div class="card-image">
+                        <img src="images/Packaging.png" alt="Packaging">
+                        </div>
+                        <div class="card-gradient-overlay"></div>
+                        <div class="card-pattern"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <h3 class="card-title">Packaging</h3>
+                        <p class="card-description">Eco-friendly options</p>
+                        <div class="card-cta">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category Items Display Area -->
+            <div id="categoryItemsContainer" class="category-items-container" style="display: none;">
+                <button id="backToGalleryBtn" class="back-to-gallery-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Gallery
+                </button>
+                <h3 id="categoryItemsTitle" class="category-items-title"></h3>
+                
+                <!-- Subcategory Buttons (for Pizza) -->
+                <div id="subcategoryButtons" class="subcategory-buttons" style="display: none;">
+                    <button class="subcategory-btn active" data-subcategory="toppings">Toopings</button>
+                    <button class="subcategory-btn" data-subcategory="pizzaBox">Pizza Box</button>
+                    <button class="subcategory-btn" data-subcategory="pizzaCheese">Pizza Cheese</button>
+                    <button class="subcategory-btn" data-subcategory="others">Others</button>
+                </div>
+                
+                <div id="categoryItemsGrid" class="category-items-grid">
+                    <!-- Items will be populated here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Story</span>
+                <h2 class="section-title">About Emam Food Distribution</h2>
+                <p class="section-subtitle">Excellence in food distribution since day one</p>
+            </div>
+            <div class="about-content">
+                <div class="about-main">
+                <div class="about-text">
+                        <div class="about-intro">
+                    <h3>Your Trusted Food Distribution Partner</h3>
+                    <p>Emam Food Distribution is a leading food distribution company committed to providing high-quality food products to restaurants, cafes, and food service establishments. With years of experience in the industry, we ensure that our clients receive only the finest products.</p>
+                        </div>
+                        <p class="about-detail">We specialize in a wide range of food categories including poultry, frozen foods, beverages, bakery items, and kitchen essentials. Our commitment to quality and customer satisfaction sets us apart in the market.</p>
+                    </div>
+                    <div class="about-visual">
+                        <div class="visual-card card-1">
+                            <div class="card-icon">
+                                <i class="fas fa-seedling"></i>
+                            </div>
+                            <h4>Quality First</h4>
+                            <p>Premium products sourced from trusted suppliers</p>
+                        </div>
+                        <div class="visual-card card-2">
+                            <div class="card-icon">
+                                <i class="fas fa-truck-fast"></i>
+                            </div>
+                            <h4>Fast Delivery</h4>
+                            <p>Reliable and timely distribution to your door</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h4>Quality Assured</h4>
+                        <p>All products meet the highest quality standards</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h4>Fast & Reliable</h4>
+                        <p>Efficient delivery service you can count on</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-pound-sign"></i>
+                        </div>
+                        <h4>Competitive Pricing</h4>
+                        <p>Best value for your business needs</p>
+                        </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h4>Excellent Service</h4>
+                        <p>Dedicated support team always ready to help</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Get in Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">We're here to help with all your food distribution needs</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Order Line</h4>
+                            <p><a href="tel:+923064025025">0306 4025025</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@emamfood.co.uk">info@emamfood.co.uk</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                            <p>Saturday: 9:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" novalidate>
+                    <div class="form-group contact-honeypot" aria-hidden="true">
+                        <label for="companyWebsite">Company website</label>
+                        <input type="text" id="companyWebsite" name="companyWebsite" tabindex="-1" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="contactName" name="name" placeholder="Your Name" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="contactEmail" name="email" placeholder="Your Email" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="contactPhone" name="phone" placeholder="Your Phone" autocomplete="tel" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="contactMessage" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <p id="contactFormStatus" class="contact-form-status" role="status" aria-live="polite" hidden></p>
+                    <button type="submit" class="btn-primary" id="contactSubmitBtn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; All Right Reserved. Emam Food Distribution</p>
+            <p class="powered-by">Powered By: zainab Imran</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/923064025025" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h2>Shopping Cart</h2>
+                <span class="close-cart">&times;</span>
+            </div>
+            <div id="cartItems" class="cart-items">
+                <!-- Cart items will be populated here -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total Items: <span id="cartTotalItems">0</span></strong>
+                </div>
+                <button id="checkoutBtn" class="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="api-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

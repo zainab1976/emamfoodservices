@@ -1,0 +1,19 @@
+{
+  "name": "emam-food-distributions",
+  "version": "1.0.0",
+  "description": "Emam Food Distribution - Food Distribution Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "static": "npx serve ."
+  },
+  "keywords": [
+    "food",
+    "distribution",
+    "halal"
+  ],
+  "author": "Zainab Imran",
+  "license": "MIT"
+}
+
