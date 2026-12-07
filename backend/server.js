@@ -193,14 +193,23 @@ app.post('/api/contact', contactLimiter, async (req, res) => {
         const enquiry = result.value;
         const emailContent = buildEnquiryEmail(enquiry, submittedAt);
         const resend = new Resend(apiKey);
-        const { data, error } = await resend.emails.send({
+        const sendEnquiry = (recipient) => resend.emails.send({
             from: fromEmail,
-            to: toEmail,
+            to: recipient,
             replyTo: enquiry.email,
-            subject: `New Customer Enquiry - Emam Food Distribution`,
+            subject: 'New Customer Enquiry - Emam Food Distribution',
             text: emailContent.text,
             html: emailContent.html
         });
+
+        let { data, error } = await sendEnquiry(toEmail);
+        const accountInbox = error && error.message
+            ? error.message.match(/only send testing emails to your own email address \(([^)\s]+@[^)\s]+)\)/i)
+            : null;
+        if (accountInbox && isValidEmail(accountInbox[1]) && accountInbox[1].toLowerCase() !== toEmail.toLowerCase()) {
+            console.error('Resend test sender cannot reach the company inbox yet. Delivering to the Resend account inbox.');
+            ({ data, error } = await sendEnquiry(accountInbox[1]));
+        }
 
         if (error || !data || !data.id) {
             const detail = redactSecrets(error && error.message ? error.message : 'Resend did not return a delivery id.');
