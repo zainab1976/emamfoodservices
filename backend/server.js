@@ -174,7 +174,7 @@ app.post('/api/contact', contactLimiter, async (req, res) => {
         }
 
         const apiKey = toHeaderValue(process.env.RESEND_API_KEY);
-        const toEmail = toHeaderValue(process.env.CONTACT_TO_EMAIL);
+        const toEmail = 'zzaaini.16@gmail.com';
         const fromEmail = toHeaderValue(process.env.CONTACT_FROM_EMAIL) || 'Emam Food Distribution <onboarding@resend.dev>';
         const keyIsConfigured = apiKey.startsWith('re_') && apiKey.length > 8;
         const localTesting = process.env.NODE_ENV !== 'production';
@@ -193,23 +193,14 @@ app.post('/api/contact', contactLimiter, async (req, res) => {
         const enquiry = result.value;
         const emailContent = buildEnquiryEmail(enquiry, submittedAt);
         const resend = new Resend(apiKey);
-        const sendEnquiry = (recipient) => resend.emails.send({
+        const { data, error } = await resend.emails.send({
             from: fromEmail,
-            to: recipient,
+            to: toEmail,
             replyTo: enquiry.email,
             subject: 'New Customer Enquiry - Emam Food Distribution',
             text: emailContent.text,
             html: emailContent.html
         });
-
-        let { data, error } = await sendEnquiry(toEmail);
-        const accountInbox = error && error.message
-            ? error.message.match(/only send testing emails to your own email address \(([^)\s]+@[^)\s]+)\)/i)
-            : null;
-        if (accountInbox && isValidEmail(accountInbox[1]) && accountInbox[1].toLowerCase() !== toEmail.toLowerCase()) {
-            console.error('Resend test sender cannot reach the company inbox yet. Delivering to the Resend account inbox.');
-            ({ data, error } = await sendEnquiry(accountInbox[1]));
-        }
 
         if (error || !data || !data.id) {
             const detail = redactSecrets(error && error.message ? error.message : 'Resend did not return a delivery id.');
