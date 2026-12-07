@@ -207,9 +207,7 @@ app.post('/api/contact', contactLimiter, async (req, res) => {
             console.error(`Resend rejected a contact enquiry: ${detail}`);
             return res.status(502).json({
                 success: false,
-                error: localTesting
-                    ? `Resend did not accept the message: ${detail}`
-                    : 'We could not send your message. Please try again, or call the order line.'
+                error: 'We could not send your message. Please try again, or call the order line.'
             });
         }
 
