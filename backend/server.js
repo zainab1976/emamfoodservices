@@ -311,13 +311,11 @@ app.use((error, req, res, next) => {
     res.status(500).json({ success: false, error: 'Something went wrong. Please try again.' });
 });
 
-if (require.main === module) {
-    const apiKey = toHeaderValue(process.env.RESEND_API_KEY);
-    app.listen(PORT, '0.0.0.0', () => {
-        console.log(`Server running on http://localhost:${PORT}`);
-        console.log(`Contact recipient configured: ${isValidEmail(toHeaderValue(process.env.CONTACT_TO_EMAIL)) ? 'yes' : 'no'}`);
-        console.log(`Resend API key: ${apiKey.startsWith('re_') && apiKey.length > 8 ? 'configured' : 'missing'}`);
-    });
-}
+const apiKey = toHeaderValue(process.env.RESEND_API_KEY);
+const server = app.listen(PORT, '0.0.0.0', () => {
+    console.log(`Server running on http://localhost:${PORT}`);
+    console.log(`Contact recipient configured: ${isValidEmail(toHeaderValue(process.env.CONTACT_TO_EMAIL)) ? 'yes' : 'no'}`);
+    console.log(`Resend API key: ${apiKey.startsWith('re_') && apiKey.length > 8 ? 'configured' : 'missing'}`);
+});
 
-module.exports = { app };
+module.exports = { app, server };
