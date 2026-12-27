@@ -6,16 +6,16 @@
 
 :root {
     /* Emam Food Distribution — Logo Brand Palette */
-    --brand-green: #22A85A;
-    --brand-green-dark: #1E7A43;
-    --brand-green-deep: #155A32;
-    --brand-green-light: #3DBF72;
-    --brand-orange: #F36F21;
-    --brand-orange-dark: #D85A12;
-    --brand-orange-light: #F28B1C;
-    --brand-gold: #F39A1B;
-    --brand-gold-light: #FFD447;
-    --brand-gold-dark: #E08A12;
+    --brand-green: #3D8B37;
+    --brand-green-dark: #2F6B2A;
+    --brand-green-deep: #1F4A1C;
+    --brand-green-light: #6BAA4A;
+    --brand-orange: #D4A017;
+    --brand-orange-dark: #B8860B;
+    --brand-orange-light: #E6C04A;
+    --brand-gold: #E0B000;
+    --brand-gold-light: #FFD966;
+    --brand-gold-dark: #C4920A;
     --brand-navy: #1E2A3A;
 
     /* Semantic tokens */
@@ -36,12 +36,12 @@
     --text-white: #FFFFFF;
 
     /* Warm logistics backgrounds */
-    --bg-primary: #FFFBF7;
-    --bg-secondary: #FFF6ED;
-    --bg-tertiary: #FFEAD4;
+    --bg-primary: #FBFDF8;
+    --bg-secondary: #F4F8EE;
+    --bg-tertiary: #EAF3D8;
     --bg-dark: #15241C;
     --bg-card: #FFFFFF;
-    --bg-card-hover: #FFF6ED;
+    --bg-card-hover: #F4F8EE;
 
     /* Legacy aliases */
     --green-light: var(--brand-green-light);
@@ -55,7 +55,7 @@
     --gradient-brand: linear-gradient(135deg, var(--brand-green-dark) 0%, var(--brand-green) 100%);
     --gradient-brand-warm: linear-gradient(135deg, var(--brand-orange) 0%, var(--brand-gold) 100%);
     --gradient-brand-full: linear-gradient(135deg, var(--brand-green-dark) 0%, var(--brand-green) 45%, var(--brand-orange) 100%);
-    --gradient-hero: linear-gradient(135deg, #FFF8EE 0%, #FFEAD4 42%, #E8F5EC 100%);
+    --gradient-hero: linear-gradient(135deg, #FBFDF8 0%, #F4F8EE 42%, #E8F5EC 100%);
     --gradient-footer: linear-gradient(135deg, #15241C 0%, #1E3A28 55%, #1E2A22 100%);
 
     /* Semantic colors */
@@ -102,10 +102,10 @@
     --spacing-3xl: 6rem;
 
     /* Brand borders & overlays */
-    --border-brand: rgba(30, 122, 67, 0.18);
-    --border-brand-warm: rgba(243, 111, 33, 0.22);
-    --overlay-green: rgba(34, 168, 90, 0.08);
-    --overlay-orange: rgba(243, 111, 33, 0.1);
+    --border-brand: rgba(47, 107, 42, 0.18);
+    --border-brand-warm: rgba(212, 160, 23, 0.28);
+    --overlay-green: rgba(61, 139, 55, 0.08);
+    --overlay-orange: rgba(224, 176, 0, 0.12);
 }
 
 html {
@@ -214,174 +214,82 @@ body {
     overflow: visible;
 }
 
-/* Emam Food Distribution Animated Logo */
+/* Emam Food Distribution logo */
 .logo {
     display: flex;
     align-items: center;
+    gap: 0.75rem;
     flex-shrink: 0;
     text-decoration: none;
 }
 
-.logo-animated {
-    color: inherit;
-}
-
-.logo-animation {
-    --logo-duration: 5s;
-    --logo-track-height: 3.4rem;
-    --logo-truck-size: 4.25rem;
-    width: min(100%, 19rem);
-    min-width: 11.5rem;
-}
-
-.logo-animation__track {
-    position: relative;
-    width: 100%;
-    height: var(--logo-track-height);
-    overflow: hidden;
-    border-radius: 0.75rem;
-}
-
-.logo-animation__truck {
-    position: absolute;
-    top: 50%;
-    left: 0;
-    width: var(--logo-truck-size);
-    height: var(--logo-truck-size);
-    transform: translate3d(-115%, -50%, 0);
-    animation: logoTruckDrive var(--logo-duration) cubic-bezier(0.42, 0, 0.2, 1) infinite;
-    will-change: transform;
-    z-index: 2;
-}
-
-.logo-animation__truck-svg {
+.logo-mark {
+    height: 72px;
+    width: auto;
     display: block;
-    width: 100%;
-    height: 100%;
+    object-fit: contain;
+    flex-shrink: 0;
 }
 
-.logo-animation__truck .logo-wheel {
-    transform-box: fill-box;
-    transform-origin: center;
-    animation: logoWheelSpin 0.85s linear infinite;
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.05;
 }
 
-.logo-animation__truck .logo-speed-line {
-    animation: logoSpeedPulse 0.9s ease-in-out infinite;
-}
-
-.logo-animation__truck .logo-speed-line--delay {
-    animation-delay: 0.25s;
-}
-
-.logo-animation__brand {
-    margin: 0.35rem 0 0;
-    text-align: center;
-    line-height: 1.15;
-    opacity: 0;
-    transform: translateY(0.55rem);
-    animation: logoBrandReveal var(--logo-duration) ease-in-out infinite;
-    pointer-events: none;
-}
-
-.logo-animation__brand-primary,
-.logo-animation__brand-secondary {
-    display: block;
+.logo-text-primary {
     font-family: Montserrat, Poppins, Arial, sans-serif;
+    font-size: 1.55rem;
     font-weight: 800;
-    letter-spacing: 0.04em;
-    text-transform: none;
-}
-
-.logo-animation__brand-primary {
-    font-size: 1.05rem;
+    letter-spacing: 0.08em;
     color: var(--brand-green-dark);
 }
 
-.logo-animation__brand-secondary {
-    margin-top: 0.1rem;
+.logo-text-secondary {
+    margin-top: 0.18rem;
+    font-family: Montserrat, Poppins, Arial, sans-serif;
     font-size: 0.72rem;
     font-weight: 700;
+    letter-spacing: 0.14em;
     color: var(--brand-gold-dark);
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
 }
 
-@keyframes logoTruckDrive {
-    0% {
-        transform: translate3d(-115%, -50%, 0);
-    }
-    14% {
-        transform: translate3d(-5%, -50%, 0);
-    }
-    48% {
-        transform: translate3d(38%, -50%, 0);
-    }
-    82% {
-        transform: translate3d(calc(100% - 8%), -50%, 0);
-    }
-    88% {
-        transform: translate3d(calc(100% + 20%), -50%, 0);
-        opacity: 1;
-    }
-    88.01%,
-    100% {
-        transform: translate3d(-115%, -50%, 0);
-        opacity: 1;
-    }
+.logo-image,
+object.logo-image {
+    height: 92px;
+    max-width: min(100%, 180px);
+    width: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+    background: transparent;
+    display: block;
+    transition: transform 0.3s ease;
+    transform-origin: center;
+    border: none;
+    outline: none;
 }
 
-@keyframes logoBrandReveal {
-    0%,
-    20% {
-        opacity: 0;
-        transform: translateY(0.55rem);
-    }
-    34%,
-    66% {
-        opacity: 1;
-        transform: translateY(0);
-    }
-    80%,
-    100% {
-        opacity: 0;
-        transform: translateY(-0.2rem);
-    }
-}
-
-@keyframes logoWheelSpin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
-}
-
-@keyframes logoSpeedPulse {
-    0%,
-    100% {
-        opacity: 0.25;
-    }
-    50% {
-        opacity: 0.85;
-    }
+.logo-image:hover {
+    transform: scale(1.03);
 }
 
 @media (max-width: 768px) {
-    .logo-animation {
-        --logo-track-height: 2.85rem;
-        --logo-truck-size: 3.55rem;
-        width: min(100%, 15.5rem);
-        min-width: 10rem;
+    .logo-mark {
+        height: 58px;
     }
 
-    .logo-animation__brand-primary {
-        font-size: 0.92rem;
+    .logo-text-primary {
+        font-size: 1.25rem;
     }
 
-    .logo-animation__brand-secondary {
+    .logo-text-secondary {
         font-size: 0.62rem;
+    }
+
+    .logo-image,
+    object.logo-image {
+        height: 76px;
+        max-width: 150px;
     }
 
     .header-top {
@@ -399,20 +307,23 @@ body {
 }
 
 @media (max-width: 480px) {
-    .logo-animation {
-        --logo-track-height: 2.5rem;
-        --logo-truck-size: 3rem;
-        width: min(100%, 13.5rem);
-        min-width: 9rem;
+    .logo-mark {
+        height: 50px;
     }
 
-    .logo-animation__brand-primary {
-        font-size: 0.82rem;
+    .logo-text-primary {
+        font-size: 1.1rem;
     }
 
-    .logo-animation__brand-secondary {
+    .logo-text-secondary {
         font-size: 0.56rem;
-        letter-spacing: 0.12em;
+        letter-spacing: 0.1em;
+    }
+
+    .logo-image,
+    object.logo-image {
+        height: 68px;
+        max-width: 132px;
     }
 
     .header-top {
@@ -433,45 +344,6 @@ body {
     .cart-btn i {
         font-size: 1.125rem;
     }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .logo-animation__truck,
-    .logo-animation__brand,
-    .logo-animation__truck .logo-wheel,
-    .logo-animation__truck .logo-speed-line {
-        animation: none;
-    }
-
-    .logo-animation__truck {
-        transform: translate3d(12%, -50%, 0);
-    }
-
-    .logo-animation__brand {
-        opacity: 1;
-        transform: none;
-    }
-}
-
-/* Legacy static logo fallback (if reused elsewhere) */
-.logo-image,
-object.logo-image {
-    height: 110px;
-    max-width: min(100%, 460px);
-    width: auto;
-    aspect-ratio: 760 / 360;
-    object-fit: contain;
-    flex-shrink: 0;
-    background: transparent;
-    display: block;
-    transition: transform 0.3s ease;
-    transform-origin: center;
-    border: none;
-    outline: none;
-}
-
-.logo-image:hover {
-    transform: scale(1.03);
 }
 
 .order-line {
@@ -2752,9 +2624,30 @@ object.logo-image {
     border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
+.footer-logo {
+    display: block;
+    height: 110px;
+    width: auto;
+    margin: 0 auto 1rem;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 0.4rem 0.6rem;
+}
+
 .footer p {
     margin-bottom: 0.5rem;
     color: var(--text-white);
+}
+
+.footer a {
+    color: var(--brand-gold-light);
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
 }
 
 .powered-by {

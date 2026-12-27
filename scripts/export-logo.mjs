@@ -5,12 +5,12 @@ import { dirname, join } from 'path';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
-const svgPath = join(root, 'images', 'lanza-logo.svg');
-const svg = readFileSync(svgPath);
+const logoPath = join(root, 'images', 'logo.png');
+const logo = readFileSync(logoPath);
 
-await sharp(svg, { density: 300 })
-  .resize(700, 420, { fit: 'inside' })
+await sharp(logo)
+  .resize(700, 700, { fit: 'inside' })
   .png()
-  .toFile(join(root, 'images', 'LOGO.png'));
+  .toFile(join(root, 'images', 'logo.png'));
 
-console.log('LOGO.png updated from emam food distribution logo');
+console.log('logo.png updated from Emam Food Distribution logo');

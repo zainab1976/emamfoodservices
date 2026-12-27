@@ -58,7 +58,7 @@ From the project root you can also run `npm start`.
   {
     "name": "Amina Khan",
     "email": "amina@example.com",
-    "phone": "0306 4025025",
+    "phone": "(+44) 7769230335",
     "message": "Please send a price list."
   }
   ```

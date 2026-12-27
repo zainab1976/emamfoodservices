@@ -1,6 +1,6 @@
 /**
  * Emam Food Distribution — Brand Theme
- * Colors extracted from logo: green #22A85A / #1E7A43, orange #F36F21, gold #F39A1B
+ * Colors extracted from logo: green #3D8B37 / #2F6B2A, gold #E0B000 / #FFD966
  */
 
 /* ─── Header & Navigation ─── */
@@ -45,13 +45,9 @@
     background: var(--brand-green-dark);
 }
 
-/* ─── Animated Logo Text ─── */
-.logo-animation__brand-primary {
-    color: var(--brand-green-dark);
-}
-
-.logo-animation__brand-secondary {
-    color: var(--brand-gold-dark);
+/* ─── Logo ─── */
+.logo-image {
+    background: transparent;
 }
 
 /* ─── Hero ─── */
@@ -394,7 +390,7 @@
     }
 
     .hero {
-        background: linear-gradient(160deg, #FFF8EE 0%, #FFEAD4 60%, #E8F5EC 100%);
+        background: linear-gradient(160deg, #FBFDF8 0%, #F4F8EE 60%, #E8F5EC 100%);
     }
 }
 

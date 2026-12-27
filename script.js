@@ -267,14 +267,14 @@ document.addEventListener('DOMContentLoaded', function() {
                 }
 
                 if (!response.ok || !data.success) {
-                    showContactStatus('error', data.error || 'We could not send your message. Please try again, or call 0306 4025025.');
+                    showContactStatus('error', data.error || 'We could not send your message. Please try again, or call (+44) 7769230335.');
                     return;
                 }
 
                 contactForm.reset();
                 showContactStatus('success', data.message || 'Thank you. Your message has been sent. We will get back to you soon.');
             } catch (error) {
-                showContactStatus('error', 'We could not reach the server. Please try again, or call 0306 4025025.');
+                showContactStatus('error', 'We could not reach the server. Please try again, or call (+44) 7769230335.');
             } finally {
                 contactSubmitting = false;
                 contactSubmitBtn.disabled = false;
@@ -1885,7 +1885,7 @@ document.addEventListener('DOMContentLoaded', function() {
             message += '\nPlease confirm availability and pricing.';
             
             // Open WhatsApp
-            const whatsappUrl = `https://wa.me/923064025025?text=${encodeURIComponent(message)}`;
+            const whatsappUrl = `https://wa.me/447769230335?text=${encodeURIComponent(message)}`;
             window.open(whatsappUrl, '_blank');
         });
     }
